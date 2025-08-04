@@ -1,0 +1,124 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+body{
+    background-image: url("images/background.jpg");
+    background-position: center;
+    background-repeat:no-repeat;
+    background-size: cover;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+
+}
+.main{
+    background:transparent;
+    backdrop-filter: blur(10px);
+    padding:25px;
+    border-radius:10px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+    width:90%;
+    max-width:500px;
+}
+.tab{
+    display:flex;
+    gap:5px;
+    justify-content: center;
+    margin-bottom:20px; 
+}
+#myIcon{
+    color:cadetblue;
+    font-size: 35px;
+}
+h1{
+    color:#333;
+    
+}
+.input{
+    display:flex;
+   
+}
+#task{
+    flex:1px;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+}
+#addBtn{
+    background-color: #31de62;
+    color: white;
+    border:none;
+    padding:10px,15px;
+    font-size: 16px;
+    border-radius: 8px;
+    width:60px;
+    cursor:pointer;
+    transition:background  0.3s  ease;
+}
+#addBtn:hover{
+    background-color: #0b832d;
+    box-shadow: 0px 3px 3px rgba(0,0,0,0.3);
+
+}
+
+#listOfTasks{
+    list-style:none;
+    margin-top:30px;
+}
+
+.taskItems{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px;
+    border:1px solid #e0e0e0;
+    border-radius: 10px;
+    margin-bottom:10px;
+    background-color: #f9f9f9;
+}
+
+.taskItems.completed span{
+    text-decoration:line-through;
+    color:#2c2c2c;
+}
+
+.taskItems span{
+    flex:1;
+    margin-left:10px;
+}
+
+.taskItems input[type="checkbox"]{
+    cursor:pointer;
+}
+
+.taskItems button{
+    background: none;
+    border:none;
+    color:#e74c3c;
+    font-size:18px;
+    cursor:pointer;
+    padding:0 8px;
+
+}
+
+
+@media(max-width:480px){
+    .input{
+        flex-direction: column;
+        gap:10px;
+        align-items: center;
+    }
+   #task{
+    width:100%;
+
+   }
+   #addBtn{
+    width:80px;
+    height:30px;
+     background-color: #0b832d;
+   }
+}
